@@ -1,0 +1,23 @@
+{
+  "id": "timeverse-svg-master-skill",
+  "name": "timeverse-svg-master-skill",
+  "version": "1.0.0",
+  "description": "Generate high-quality SVG images categorized by usage scenarios including icons, illustrations, charts, UI components, logos, and data visualization. Invoke when user asks to create/generate/design SVG graphics, icons, illustrations, charts, diagrams, UI components, logos, or data visualizations.",
+  "author": "TimeVerseStudio",
+  "tags": [
+    "svg",
+    "icon",
+    "illustration",
+    "chart",
+    "diagram",
+    "ui-component",
+    "logo",
+    "data-visualization",
+    "graphic-design"
+  ],
+  "entry": "./SKILL.md",
+  "requires": {
+    "bins": []
+  },
+  "dependMcp": []
+}
